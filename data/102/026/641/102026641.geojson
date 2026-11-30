@@ -17,6 +17,24 @@
     "lbl:longitude":121.549514,
     "lbl:max_zoom":13.0,
     "lbl:min_zoom":6.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=102026641 name=Pan-ch\u2019iao language=zho privateuse=variant: \"Pan-ch'iao is Banqiao, the former Taipei County seat now in New Taipei, and T'ai-pei-hsien is Taipei County, not Taipei City.\"",
+            "property":"name:zho_x_variant"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=102026641 name=Pan-ch\u2019iao-chen language=zho privateuse=variant: \"Pan-ch'iao is Banqiao, the former Taipei County seat now in New Taipei, and T'ai-pei-hsien is Taipei County, not Taipei City.\"",
+            "property":"name:zho_x_variant"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=102026641 name=Pan-ch\u2019iao-chieh language=zho privateuse=variant: \"Pan-ch'iao is Banqiao, the former Taipei County seat now in New Taipei, and T'ai-pei-hsien is Taipei County, not Taipei City.\"",
+            "property":"name:zho_x_variant"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=102026641 name=T\u2019ai-pei-hsien language=zho privateuse=variant: \"Pan-ch'iao is Banqiao, the former Taipei County seat now in New Taipei, and T'ai-pei-hsien is Taipei County, not Taipei City.\"",
+            "property":"name:zho_x_variant"
+        }
+    ],
     "mps:latitude":25.058464,
     "mps:longitude":121.549514,
     "mz:hierarchy_label":1,
@@ -610,11 +628,7 @@
         "T\u2019ai-pei"
     ],
     "name:zho_x_variant":[
-        "Pan-ch\u2019iao-chieh",
         "T\u2019ai-pei Shih",
-        "Pan-ch\u2019iao",
-        "T\u2019ai-pei-hsien",
-        "Pan-ch\u2019iao-chen",
         "\u53f0\u5317\u5e02",
         "\u81fa\u5317\u5e02"
     ],
@@ -768,7 +782,7 @@
         }
     ],
     "wof:id":102026641,
-    "wof:lastmodified":1690875925,
+    "wof:lastmodified":1796066469,
     "wof:megacity":1,
     "wof:name":"Taipei",
     "wof:parent_id":85679583,

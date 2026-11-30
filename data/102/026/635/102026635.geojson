@@ -11,11 +11,19 @@
     "geom:longitude":121.441975,
     "gn:latitude":25.17196,
     "gn:longitude":121.4429,
+    "gn:population":189271,
     "iso:country":"TW",
     "lbl:latitude":25.173859,
     "lbl:longitude":121.444113,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 1667982: \"189271\"",
+            "property":"wof:population",
+            "url":"https://www.geonames.org/1667982"
+        }
+    ],
     "mps:latitude":25.173859,
     "mps:longitude":121.444113,
     "mz:hierarchy_label":1,
@@ -106,6 +114,7 @@
     "src:geom":"quattroshapes",
     "src:geom_alt":[],
     "src:lbl_centroid":"mapshaper",
+    "src:population":"geonames",
     "wof:belongsto":[
         102191569,
         85632403,
@@ -130,10 +139,12 @@
         }
     ],
     "wof:id":102026635,
-    "wof:lastmodified":1690875918,
+    "wof:lastmodified":1796066469,
     "wof:name":"Danshui",
     "wof:parent_id":85679585,
     "wof:placetype":"locality",
+    "wof:population":189271,
+    "wof:population_rank":9,
     "wof:repo":"whosonfirst-data-admin-tw",
     "wof:superseded_by":[],
     "wof:supersedes":[],
